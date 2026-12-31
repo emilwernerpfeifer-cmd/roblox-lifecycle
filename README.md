@@ -52,6 +52,10 @@ lifecycle.join(player.UserId, player)
 lifecycle.leave(player.UserId, player)
 ```
 
+## Credits
+
+Wenn du dieses System in deinem Spiel oder Projekt verwendest, erwähne bitte **emilwernerpfeifer** in den Credits / About / Beschreibung.
+
 ## License
 
 MIT
