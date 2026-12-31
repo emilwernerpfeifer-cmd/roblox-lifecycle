@@ -1,6 +1,6 @@
 # roblox-lifecycle
 
-Modular player join / leave lifecycle for Roblox (Luau).
+**v1.0.0** — Modular player join / leave lifecycle for Roblox (Luau).
 
 Handles ordered hooks, safe failure during join, reverse-order leave, and clean server shutdown. Designed so data systems can save reliably on leave without half-loaded state.
 
